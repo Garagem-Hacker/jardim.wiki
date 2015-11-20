@@ -1,5 +1,12 @@
 Welcome to the jardim wiki!
 
+A ideia é que este projeto seja a base de conhecimento sobre jardins convencionais e hidropônicos autônomos.
+
+Um dia vamos ter os garden shields da GaragemHacker!
+
+História
+--------
+
 Este projeto começou com um convite para o GaragemHacker participar do evento Make It Big
 organizado pela Aldeia Coworking no mês de Novembro de 2015.
 
@@ -15,6 +22,9 @@ pensando ou ainda estavam no correios.
 
 Como perdemos o time de entregar uma interação minima viável no dia demos um passo atras e para evitar sustos
 o melhor caminho é o desenvolvimento de placas de circuito para o Arduíno chamadas de shields.
+
+Caracteristicas
+---------------
 
 Estas são features pensadas para o jardim:
 
@@ -47,7 +57,7 @@ O que temos?
 O que precisamos?
 -----------------
 
-Para primeira faze que é adicionar LEDs e som.
+Para primeira fase que é adicionar LEDs e som.
 
 | Quantidade  |	Descrição                                         |
 |-------------|---------------------------------------------------|
